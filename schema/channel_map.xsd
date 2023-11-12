@@ -169,6 +169,7 @@
   -->
   <xs:group name="nodeGroup">
     <xs:choice>
+      <xs:element name="RAYRAW"          type="DAQNodeType"/>
       <xs:element name="SoyTimeStamp"    type="DAQNodeType"/>
       <xs:element name="Hul3DMtx"        type="DAQNodeType"/>
       <xs:element name="HulScaler"       type="DAQNodeType"/>
