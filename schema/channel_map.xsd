@@ -169,7 +169,7 @@
   -->
   <xs:group name="nodeGroup">
     <xs:choice>
-      <xs:element name="RAYRAW"          type="DAQNodeType"/>
+      <xs:element name="Rayraw"          type="DAQNodeType"/>
       <xs:element name="SoyTimeStamp"    type="DAQNodeType"/>
       <xs:element name="Hul3DMtx"        type="DAQNodeType"/>
       <xs:element name="HulScaler"       type="DAQNodeType"/>
@@ -195,6 +195,7 @@
   -->
   <xs:group name="unpackerLoopGroup">
     <xs:choice>
+      <xs:element name="Rayraw"             type="DAQNodeType"/>
       <xs:element name="DAQNode"            type="DAQNodeType"/>
       <xs:element name="Copper"             type="CopperType"/>
       <xs:element name="CopperLite"         type="CopperType"/>

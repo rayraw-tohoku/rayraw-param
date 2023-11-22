@@ -6,23 +6,23 @@
   <!--________________________________________________________________-->
   <DAQNode node_id="1" name="k18eb">
 
-    <!--______CFT for RAYRAW bench______________________________________-->
-    <RAYRAW node_id="0x101" name="rayraw-1">
-      <for var="ch" from="0" to="15"><for var="data" from="0" to="3">
-    	<FE ch="ch" data="data"><D Device="CFT" plane="0" ch="2 * ch + 513" data="data"/></FE>
+    <!--______CFT for RAYRAW bench (Use only UV-2 and Phi-2)____________-->
+    <Rayraw node_id="0x2329" name="rayraw-1">
+      <for var="ch" from="0" to="15"><for var="data" from="0" to="2">
+    	<FE ch="ch" data="data"><D Device="CFT_rayraw" plane="UV-2" ch="2 * ch + 97" data="data"/></FE>
       </for></for>
-      <for var="ch" from="16" to="31"><for var="data" from="0" to="3">
-    	<FE ch="ch" data="data"><D Device="CFT" plane="0" ch="2 * (ch - 16) + 512" data="data"/></FE>
+      <for var="ch" from="16" to="31"><for var="data" from="0" to="2">
+    	<FE ch="ch" data="data"><D Device="CFT_rayraw" plane="UV-2" ch="2 * (ch - 16) + 96" data="data"/></FE>
       </for></for>
-    </RAYRAW>
-    <RAYRAW node_id="0x102" name="rayraw-2">
-      <for var="ch" from="0" to="15"><for var="data" from="0" to="3">
-    	<FE ch="ch" data="data"><D Device="CFT" plane="1" ch="2 * ch + 97" data="data"/></FE>
+    </Rayraw>
+    <Rayraw node_id="0x232a" name="rayraw-2">
+      <for var="ch" from="0" to="15"><for var="data" from="0" to="2">
+    	<FE ch="ch" data="data"><D Device="CFT_rayraw" plane="Phi-2" ch="2 * ch + 513" data="data"/></FE>
       </for></for>
-      <for var="ch" from="16" to="31"><for var="data" from="0" to="3">
-    	<FE ch="ch" data="data"><D Device="CFT" plane="1" ch="2 * (ch - 16) + 96" data="data"/></FE>
+      <for var="ch" from="16" to="31"><for var="data" from="0" to="2">
+    	<FE ch="ch" data="data"><D Device="CFT_rayraw" plane="Phi-2" ch="2 * (ch - 16) + 512" data="data"/></FE>
       </for></for>
-    </RAYRAW>
+    </Rayraw>
     <!--________________________________________________________________-->
     <VmeMaster node_id="0x201" name="vme01">
       <VmeRm address="0xff010000">
