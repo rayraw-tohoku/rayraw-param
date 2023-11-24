@@ -5,7 +5,7 @@
 # Hodoscope
 #------------------------------------------------------------------------------
 
-## CFT for rayraw_bench
+## RAYRAW
 TdcRAYRAW 0 1000000
 PedRAYRAW 512
 
