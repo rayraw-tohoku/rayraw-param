@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+
+<channel_map xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+             xsi:noNamespaceSchemaLocation="schema/channel_map.xsd">
+
+  <!--________________________________________________________________-->
+  <DAQNode node_id="1" name="k18eb">
+
+    <!--______RAYRAW bench ____________-->
+    <Rayraw node_id="0x101" name="rayraw-1">
+      <for var="ch" from="0" to="31">
+	<for var="data" from="0" to="1">
+    	<FE ch="ch" data="data"><D Device="RAYRAW" plane="0" segment="ch" data="data"/></FE>
+	</for>
+	<for var="data" from="2" to="4">
+    	<FE ch="ch" data="data"><D Device="RAYRAWdummy" plane="0" segment="ch" data="data"/></FE>
+	</for>
+      </for>
+    </Rayraw>
+<!--
+    <Rayraw node_id="0x101" name="rayraw-1">
+      <for var="ch" from="0" to="31"><for var="data" from="2" to="4">
+    	<FE ch="ch" data="data"><D Device="RAYRAWdummy" plane="0" segment="ch" data="data"/></FE>
+      </for></for>
+    </Rayraw>
+-->
+    <HulHRTdc node_id="2001" name="hul01hr-1">
+      <for var="ch" from="0" to="31"><for var="data" from="0" to="2">
+    	<FE ch="ch" data="data"><D Device="RAYRAW" plane="0" segment="ch" data="data + 2"/></FE>
+      </for>
+    	<FE ch="ch" data="3"><D Device="HR-TDCdummy" plane="0" segment="ch" data="3"/></FE>
+      </for>
+    </HulHRTdc>
+<!--
+    <HulHRTdc node_id="2001" name="hul01hr-1">
+      <for var="ch" from="0" to="31"><for var="data" from="3" to="3">
+    	<FE ch="ch" data="data"><D Device="HR-TDCdummy" plane="0" segment="ch" data="data"/></FE>
+      </for></for>
+    </HulHRTdc>
+-->
+</DAQNode>
+</channel_map>
